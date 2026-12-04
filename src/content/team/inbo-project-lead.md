@@ -6,6 +6,7 @@ photo: "/images/team/StienHeremans.jpg"
 email: "stien.heremans@inbo.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/stien-heremans-remote-sensing-environment/"
+institution_page: ""
 work_packages: [WP3, WP7]
 order: 5
 placeholder: true

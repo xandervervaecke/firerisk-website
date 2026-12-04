@@ -93,6 +93,12 @@ const links = computed(() => {
     p.email && { label: 'E-mail', icon: 'mail', href: `mailto:${p.email}` },
     p.website && { label: 'Website', icon: 'globe', href: p.website, external: true },
     p.linkedin && { label: 'LinkedIn', icon: 'linkedin', href: p.linkedin, external: true },
+    partner.value?.website && {
+      label: partner.value.institution_short || partner.value.short,
+      icon: 'building',
+      href: p.institution_page || partner.value.website,
+      external: true,
+    },
     p.orcid && { label: 'ORCID', icon: 'orcid', href: p.orcid.startsWith('http') ? p.orcid : `https://orcid.org/${p.orcid}`, external: true },
   ].filter(Boolean)
 })

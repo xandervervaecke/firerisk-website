@@ -28,6 +28,7 @@ const paths = {
   'arrow-left': '<path d="M20 12H4M10 6l-6 6 6 6"/>',
   'arrow-down': '<path d="M12 4v16M6 14l6 6 6-6"/>',
   mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+  building: '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6M9 11h.01M15 11h.01"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/>',
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.5v.01M12 16v-5.5M12 13c0-1.7 1-2.5 2.2-2.5 1.3 0 1.8.9 1.8 2.3V16"/>',
   orcid: '<circle cx="12" cy="12" r="9"/><path d="M9 10v6M9 7.5v.01M12 16V8h2.2a4 4 0 0 1 0 8H12Z"/>',

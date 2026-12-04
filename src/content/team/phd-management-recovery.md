@@ -6,6 +6,7 @@ photo: ""
 email: "martin.rueegg@kuleuven.be"
 website: ""
 linkedin: ""
+institution_page: ""
 work_packages: [WP3, WP7]
 order: 12
 placeholder: true

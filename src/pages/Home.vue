@@ -110,7 +110,10 @@
         </div>
         <ul class="wordmarks">
           <li v-for="(name, i) in institutions" :key="name" v-reveal="i * 60">
-            <span>{{ name }}</span>
+            <span>
+              <PartnerLogo :src="institutionLogo(name)" alt="" :height="34" />
+              {{ name }}
+            </span>
           </li>
         </ul>
       </div>
@@ -159,7 +162,8 @@
 
 <script setup>
 import { computed } from 'vue'
-import { news, institutions, site, getPartner } from '@/content'
+import { news, institutions, institutionLogo, site, getPartner } from '@/content'
+import PartnerLogo from '@/components/PartnerLogo.vue'
 import { usePageMeta } from '@/composables/usePageMeta'
 import Hero from '@/components/Hero.vue'
 import SectionHeader from '@/components/SectionHeader.vue'
@@ -375,8 +379,11 @@ const objectives = [
 }
 .wordmarks span {
   display: flex;
-  align-items: center;
-  min-height: 112px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.9rem;
+  min-height: 140px;
   padding: 1.25rem 1.25rem 1.25rem 0;
   font-size: 1.15rem;
   font-weight: 600;

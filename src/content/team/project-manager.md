@@ -6,6 +6,7 @@ photo: "/images/team/SamOttoy.jpg"
 email: "sam.ottoy@pxl.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/sam-ottoy-158373b5/"
+institution_page: ""
 work_packages: [WP10]
 order: 1
 placeholder: true

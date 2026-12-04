@@ -6,6 +6,7 @@ photo: "/images/team/JarneLecoutre.jpg"
 email: "jarne.lecoutre@uhasselt.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/jarne-lecoutre/"
+institution_page: ""
 work_packages: [WP1, WP4]
 order: 10
 placeholder: true

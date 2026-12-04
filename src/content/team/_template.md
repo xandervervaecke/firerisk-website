@@ -9,6 +9,7 @@ photo: "/images/team/firstname-lastname.webp"   # optional, square-ish portrait
 email: ""
 website: ""
 linkedin: ""
+institution_page: ""             # optional: your staff page on the institution website
 orcid: ""
 work_packages: [WP1, WP4]
 order: 50                         # optional: lower numbers are listed first

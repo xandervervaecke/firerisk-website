@@ -6,6 +6,7 @@ photo: "/images/team/AlexanderVanHout.jpg"
 email: "alexander.vanhout@kuleuven.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/alexander-van-hout-2b4857305/"
+institution_page: ""
 work_packages: [WP2]
 order: 11
 placeholder: true

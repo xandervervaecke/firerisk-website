@@ -1,10 +1,23 @@
 <template>
   <header class="site-header" :class="{ solid: scrolled || open, open }">
     <div class="container bar">
-      <RouterLink to="/" class="brand" aria-label="FireRisk home">
-        <LogoMark :size="26" />
-        <span>FireRisk</span>
-      </RouterLink>
+      <div class="brand-group">
+        <RouterLink to="/" class="brand" aria-label="FireRisk home">
+          <LogoMark :size="26" />
+          <span>FireRisk</span>
+        </RouterLink>
+        <a
+          v-if="funder?.logo"
+          :href="funder.website"
+          class="funder"
+          target="_blank"
+          rel="noopener noreferrer"
+          :aria-label="`Funded by ${funder.name}`"
+        >
+          <span class="funder-label mono">Funded by</span>
+          <PartnerLogo :src="funder.logo" :alt="funder.short || funder.name" :height="20" />
+        </a>
+      </div>
 
       <nav class="nav" aria-label="Main navigation">
         <RouterLink
@@ -56,6 +69,10 @@ import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import LogoMark from './LogoMark.vue'
 import Icon from './Icon.vue'
+import PartnerLogo from './PartnerLogo.vue'
+import { site } from '@/content'
+
+const funder = site.funder
 
 const links = [
   { to: '/', label: 'Home' },
@@ -106,6 +123,40 @@ onBeforeUnmount(() => {
   align-items: center;
   justify-content: space-between;
   height: var(--header-h);
+}
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.85rem, 2vw, 1.4rem);
+  min-width: 0;
+}
+.funder {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-left: clamp(0.85rem, 2vw, 1.4rem);
+  border-left: 1px solid rgba(244, 242, 236, 0.25);
+  opacity: 0.85;
+  transition: opacity 0.25s;
+}
+.funder:hover {
+  opacity: 1;
+}
+.funder-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  color: var(--on-dark-muted);
+}
+/* The FWO logo is single-colour navy: show it white on the dark bar. */
+.funder :deep(.partner-logo) {
+  filter: brightness(0) invert(1);
+}
+@media (max-width: 420px) {
+  .funder-label {
+    display: none;
+  }
 }
 .brand {
   display: inline-flex;

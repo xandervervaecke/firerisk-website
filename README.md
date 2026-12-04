@@ -310,11 +310,10 @@ All project facts on the site come from the *FireRisk scientific project descrip
 |---|---|---|
 | Project e-mail address | `site.yaml → email` | "To be announced" on Contact, contact form disabled. Once set, the form sends messages to this address via formsubmit.co. The first message triggers a one-time activation e-mail: click the link in it and the form works. |
 | Production URL / domain | `site.yaml → url` | Needed for sitemap, canonical and absolute social-card URLs |
-| Funding acknowledgement (the description refers to FWO reporting guidelines — please confirm the exact funder line) | `site.yaml → funding` | Hidden |
 | Social media channels | `site.yaml → social` | Hidden |
 | Names, photos, e-mail, biographies, interests and publications of all team members | `src/content/team/*.md` | 11 role-based profiles marked "Name to be announced / Profile details to be added" |
 | Principal investigators / supervisors | new files in `src/content/team/` | Not shown |
-| Official partner logos (with permission) | e.g. `public/images/partners/` | Partners are shown as typographic names |
+| Check the logos | `public/images/logos/` (set in `partners.yaml → logo` and `site.yaml → funder`) | The FWO, UHasselt, KU Leuven and UAntwerp logos come from Wikimedia Commons, INBO and PXL from their own websites. Swap in the official files from each communication office if you have them |
 | Exact URLs of the CMK research unit page and other partner sub-pages | `partners.yaml → website` | Main university sites used |
 | Project start date and duration | could be added to `site.yaml` and the home page | Not shown |
 | Real project news | `src/content/news/` | Three introductory articles based on the project description; review their dates and wording before launch |

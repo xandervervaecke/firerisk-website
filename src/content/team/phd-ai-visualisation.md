@@ -6,6 +6,7 @@ photo: "/images/team/XanderVervaecke.jpg"
 email: "xander.vervaecke@uhasselt.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/xander-vervaecke/"
+institution_page: ""
 work_packages: [WP6]
 order: 14
 placeholder: true

@@ -6,6 +6,7 @@ photo: "/images/team/KoenGoffings.jpg"
 email: "koen.goffings@pxl.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/koen-goffings-91863466/"
+institution_page: ""
 work_packages: [WP5, WP8]
 order: 4
 placeholder: true

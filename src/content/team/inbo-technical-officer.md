@@ -6,6 +6,7 @@ photo: "/images/team/MarijkeThoonen.jpg"
 email: "marijke.thoonen@inbo.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/marijke-thoonen-0b871658/"
+institution_page: ""
 work_packages: [WP7]
 order: 6
 placeholder: true

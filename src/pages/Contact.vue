@@ -90,7 +90,10 @@
         <ul class="partner-list">
           <li v-for="(p, i) in partnerCards" :id="`partner-${p.slug}`" :key="p.id" class="partner" v-reveal="i * 50">
             <div class="p-id">
-              <p class="p-short mono">{{ p.short }}</p>
+              <div class="p-top">
+                <PartnerLogo :src="p.logo" alt="" :height="26" />
+                <p class="p-short mono">{{ p.short }}</p>
+              </div>
               <h3>{{ p.name }}</h3>
               <p v-if="p.role" class="role">{{ p.role }}</p>
             </div>
@@ -124,6 +127,7 @@ import { usePageMeta } from '@/composables/usePageMeta'
 import PageHero from '@/components/PageHero.vue'
 import Icon from '@/components/Icon.vue'
 import ContactForm from '@/components/ContactForm.vue'
+import PartnerLogo from '@/components/PartnerLogo.vue'
 
 usePageMeta({
   title: 'Contact',
@@ -329,8 +333,14 @@ a.email:hover {
 .partner:hover {
   background: rgba(244, 242, 236, 0.5);
 }
+.p-top {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 0.6rem;
+}
 .p-short {
-  margin: 0 0 0.3rem;
+  margin: 0;
   font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;

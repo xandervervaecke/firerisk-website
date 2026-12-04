@@ -6,6 +6,7 @@ photo: "/images/team/NeleWitters.jpg"
 email: "nele.witters@uhasselt.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/nele-witters-55b2954/"
+institution_page: ""
 work_packages: [WP9]
 order: 2
 placeholder: true

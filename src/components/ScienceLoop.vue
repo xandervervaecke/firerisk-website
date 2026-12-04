@@ -54,6 +54,7 @@
           :id="`panel-${current.id}`"
           :key="current.id"
           class="panel"
+          :class="`phase-${current.id}`"
           role="tabpanel"
           :aria-labelledby="`tab-${current.id}`"
         >
@@ -244,7 +245,7 @@ const segments = [
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--c);
 }
 .h3 {
   font-size: clamp(1.8rem, min(3.4vw, 5.4vh), 2.6rem);
@@ -277,7 +278,7 @@ const segments = [
 }
 .wp-code {
   font-size: 0.8rem;
-  color: var(--gold);
+  color: var(--c);
 }
 .wp-title {
   font-weight: 600;
@@ -295,7 +296,7 @@ const segments = [
   transition: transform 0.35s var(--ease), color 0.2s;
 }
 .wp-row:hover .icon {
-  color: var(--gold);
+  color: var(--c);
   transform: translate(3px, -3px);
 }
 .swap-enter-active,

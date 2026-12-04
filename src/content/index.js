@@ -30,6 +30,7 @@ const partnerById = Object.fromEntries(partners.map((p) => [p.id, p]))
 export const getPartner = (id) => partnerById[id]
 /** Unique institutions (UHasselt has two research units in the consortium). */
 export const institutions = [...new Set(partners.map((p) => p.institution))]
+export const institutionLogo = (name) => partners.find((p) => p.institution === name)?.logo || ''
 export const institutionShort = (name) => partners.find((p) => p.institution === name)?.institution_short || name
 
 /* ---------- Phases of the wildfire science loop ---------- */

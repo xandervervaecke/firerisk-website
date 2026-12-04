@@ -6,6 +6,7 @@ photo: "/images/team/ZoeHollanders.jpg"
 email: "zoe.hollanders@uantwerpen.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/zo%C3%AB-hollanders-972609334/"
+institution_page: ""
 work_packages: [WP5, WP8]
 order: 13
 placeholder: true
