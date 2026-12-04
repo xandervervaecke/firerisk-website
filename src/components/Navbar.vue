@@ -14,7 +14,6 @@
           rel="noopener noreferrer"
           :aria-label="`Funded by ${funder.name}`"
         >
-          <span class="funder-label mono">Funded by</span>
           <PartnerLogo :src="funder.logo" :alt="funder.short || funder.name" :height="20" />
         </a>
       </div>
@@ -142,21 +141,9 @@ onBeforeUnmount(() => {
 .funder:hover {
   opacity: 1;
 }
-.funder-label {
-  font-size: 0.62rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  line-height: 1.2;
-  color: var(--on-dark-muted);
-}
 /* The FWO logo is single-colour navy: show it white on the dark bar. */
 .funder :deep(.partner-logo) {
   filter: brightness(0) invert(1);
-}
-@media (max-width: 420px) {
-  .funder-label {
-    display: none;
-  }
 }
 .brand {
   display: inline-flex;
