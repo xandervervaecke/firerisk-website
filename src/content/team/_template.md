@@ -10,7 +10,7 @@ email: ""
 website: ""
 linkedin: ""
 institution_page: ""             # optional: your staff page on the institution website
-orcid: ""
+orcid: ""                         # ORCID iD, e.g. 0000-0002-1825-0097. Publications are loaded from ORCID automatically
 work_packages: [WP1, WP4]
 order: 50                         # optional: lower numbers are listed first
 ---
@@ -23,7 +23,3 @@ Short biography in the third person.
 
 - Interest one
 - Interest two
-
-## Publications
-
-- Author, A. (2026). Title. *Journal*, volume, pages. [doi](https://doi.org/...)

@@ -6,6 +6,7 @@ photo: "/images/team/LisaPartoens.jpg"
 email: "lisa.partoens@inbo.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/lisa-partoens-95042a158/"
+orcid: ""
 institution_page: ""
 work_packages: [WP1, WP2, WP3, WP7, WP9]
 order: 3
@@ -21,9 +22,5 @@ Based at INBO. Supports the design and uptake of the land management and post-fi
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

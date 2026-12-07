@@ -6,6 +6,7 @@ photo: "/images/team/ZoeHollanders.jpg"
 email: "zoe.hollanders@uantwerpen.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/zo%C3%AB-hollanders-972609334/"
+orcid: ""
 institution_page: ""
 work_packages: [WP5, WP8]
 order: 13
@@ -21,9 +22,5 @@ Doctoral position at the University of Antwerp, co-supervised by PXL. Researches
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

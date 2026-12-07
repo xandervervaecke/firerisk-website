@@ -33,6 +33,7 @@ Tips:
 - Files that start with `_` are not shown on the website.
 - Write `draft: true` at the top to hide something without deleting it.
 - If a value has a `: ` in it, put it between quotes: `position: "Researcher: fire models"`.
+- Team members: fill in `orcid` and their publications appear by themselves. No need to type them.
 
 More details are in the sections below.
 
@@ -150,7 +151,8 @@ After adding or editing a file:
    email: "jane.doe@kuleuven.be"
    website: "https://…"
    linkedin: "https://www.linkedin.com/in/…"
-   orcid: "0000-0000-0000-0000"
+   institution_page: ""            # optional staff page; otherwise the institution website
+   orcid: "0000-0000-0000-0000"    # publications are loaded from ORCID automatically
    work_packages: [WP2]
    order: 20                       # optional; lower = listed first
    ---
@@ -165,10 +167,9 @@ After adding or editing a file:
    ## Research interests
    - Microclimate
    - Remote sensing
-
-   ## Publications
-   - Doe, J. (2026). Title. *Journal*. https://doi.org/…
    ```
+
+   Do not write a publications list. Fill in `orcid` instead: the website downloads the person's public publications from ORCID every time it is built (each push, and automatically every Monday). Each publication is listed once, newest first, with a link to its DOI. To change what appears, edit the works on the person's ORCID page.
 
 4. Add the photo to `public/images/team/` (see [images](#images-video-and-other-assets)).
 
@@ -311,7 +312,7 @@ All project facts on the site come from the *FireRisk scientific project descrip
 | Project e-mail address | `site.yaml → email` | "To be announced" on Contact, contact form disabled. Once set, the form sends messages to this address via formsubmit.co. The first message triggers a one-time activation e-mail: click the link in it and the form works. |
 | Production URL / domain | `site.yaml → url` | Needed for sitemap, canonical and absolute social-card URLs |
 | Social media channels | `site.yaml → social` | Hidden |
-| Names, photos, e-mail, biographies, interests and publications of all team members | `src/content/team/*.md` | 11 role-based profiles marked "Name to be announced / Profile details to be added" |
+| Names, photos, e-mail, biographies, interests and ORCID iDs (for publications) of all team members | `src/content/team/*.md` | 11 role-based profiles marked "Name to be announced / Profile details to be added" |
 | Principal investigators / supervisors | new files in `src/content/team/` | Not shown |
 | Check the logos | `public/images/logos/` (set in `partners.yaml → logo` and `site.yaml → funder`) | The FWO, UHasselt, KU Leuven and UAntwerp logos come from Wikimedia Commons, INBO and PXL from their own websites. Swap in the official files from each communication office if you have them |
 | Exact URLs of the CMK research unit page and other partner sub-pages | `partners.yaml → website` | Main university sites used |

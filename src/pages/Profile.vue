@@ -50,6 +50,10 @@
             <h2 :id="`s-${s.id}`" class="block-title">{{ s.title }}</h2>
             <MarkdownContent :html="s.html" />
           </section>
+          <section v-if="pubs.length" class="block" aria-labelledby="s-publications">
+            <h2 id="s-publications" class="block-title">Publications</h2>
+            <PublicationList :items="pubs" :orcid="orcid" :updated="pubsUpdated" />
+          </section>
         </article>
 
         <aside v-if="wps.length" class="aside" aria-labelledby="wp-involvement">
@@ -79,11 +83,15 @@ import SmartImage from '@/components/SmartImage.vue'
 import MarkdownContent from '@/components/MarkdownContent.vue'
 import PhaseTag from '@/components/PhaseTag.vue'
 import Icon from '@/components/Icon.vue'
+import PublicationList from '@/components/PublicationList.vue'
 import NotFound from './NotFound.vue'
+import publications, { updated as pubsUpdated } from 'virtual:publications'
 
 const route = useRoute()
 const person = computed(() => getPerson(route.params.slug))
 const partner = computed(() => person.value && getPartner(person.value.partner))
+const orcid = computed(() => String(person.value?.orcid || '').match(/\d{4}-\d{4}-\d{4}-\d{3}[\dX]/i)?.[0].toUpperCase() || '')
+const pubs = computed(() => publications[orcid.value] || [])
 const wps = computed(() => (person.value?.work_packages || []).map(getWorkPackageByCode).filter(Boolean))
 
 const links = computed(() => {
@@ -99,7 +107,7 @@ const links = computed(() => {
       href: p.institution_page || partner.value.website,
       external: true,
     },
-    p.orcid && { label: 'ORCID', icon: 'orcid', href: p.orcid.startsWith('http') ? p.orcid : `https://orcid.org/${p.orcid}`, external: true },
+    orcid.value && { label: 'ORCID', icon: 'orcid', href: `https://orcid.org/${orcid.value}`, external: true },
   ].filter(Boolean)
 })
 

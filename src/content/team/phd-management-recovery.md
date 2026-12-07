@@ -6,6 +6,7 @@ photo: ""
 email: "martin.rueegg@kuleuven.be"
 website: ""
 linkedin: ""
+orcid: ""
 institution_page: ""
 work_packages: [WP3, WP7]
 order: 12
@@ -21,9 +22,5 @@ Doctoral position at KU Leuven, co-supervised by INBO. Studies how land manageme
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

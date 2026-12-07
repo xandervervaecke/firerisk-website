@@ -6,6 +6,7 @@ photo: "/images/team/MarijkeThoonen.jpg"
 email: "marijke.thoonen@inbo.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/marijke-thoonen-0b871658/"
+orcid: ""
 institution_page: ""
 work_packages: [WP7]
 order: 6
@@ -21,9 +22,5 @@ Based at INBO. Supports field work for post-fire resilience monitoring ([WP7](/r
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

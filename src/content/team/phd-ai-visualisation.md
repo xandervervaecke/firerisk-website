@@ -6,6 +6,7 @@ photo: "/images/team/XanderVervaecke.jpg"
 email: "xander.vervaecke@uhasselt.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/xander-vervaecke/"
+orcid: ""
 institution_page: ""
 work_packages: [WP6]
 order: 14
@@ -21,9 +22,5 @@ Doctoral position at Hasselt University (Digital Future Lab). Develops the AI-en
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

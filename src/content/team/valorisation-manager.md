@@ -6,6 +6,7 @@ photo: "/images/team/NeleWitters.jpg"
 email: "nele.witters@uhasselt.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/nele-witters-55b2954/"
+orcid: ""
 institution_page: ""
 work_packages: [WP9]
 order: 2
@@ -21,9 +22,5 @@ Based at Hasselt University. Works with the entire team to bring FireRisk's resu
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

@@ -6,6 +6,7 @@ photo: "/images/team/AlexanderVanHout.jpg"
 email: "alexander.vanhout@kuleuven.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/alexander-van-hout-2b4857305/"
+orcid: ""
 institution_page: ""
 work_packages: [WP2]
 order: 11
@@ -21,9 +22,5 @@ Doctoral position at KU Leuven. Develops high-resolution, near-real-time informa
 <!-- To be supplied -->
 
 ## Research interests
-
-<!-- To be supplied -->
-
-## Publications
 
 <!-- To be supplied -->

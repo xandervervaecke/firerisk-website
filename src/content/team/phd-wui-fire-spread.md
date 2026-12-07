@@ -6,6 +6,7 @@ photo: "/images/team/JarneLecoutre.jpg"
 email: "jarne.lecoutre@uhasselt.be"
 website: ""
 linkedin: "https://www.linkedin.com/in/jarne-lecoutre/"
+orcid: "0009-0001-6460-1564"
 institution_page: ""
 work_packages: [WP1, WP4]
 order: 10
@@ -31,7 +32,3 @@ Jarne holds an MSc in Bioscience Engineering (Land, Water, and Climate) from Ghe
 - Geospatial engineering, remote sensing, and spatial data pipelines
 
 - Applied machine learning and AI for environmental and climate modeling
-
-## Publications
-
-<!-- To be supplied -->
