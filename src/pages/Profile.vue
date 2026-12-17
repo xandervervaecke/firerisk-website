@@ -48,11 +48,8 @@
           <div v-if="person.intro" class="prose-wrap"><MarkdownContent :html="person.intro" /></div>
           <section v-for="s in person.sections" :key="s.id" class="block" :aria-labelledby="`s-${s.id}`">
             <h2 :id="`s-${s.id}`" class="block-title">{{ s.title }}</h2>
-            <MarkdownContent :html="s.html" />
-          </section>
-          <section v-if="pubs.length" class="block" aria-labelledby="s-publications">
-            <h2 id="s-publications" class="block-title">Publications</h2>
-            <PublicationList :items="pubs" :orcid="orcid" :updated="pubsUpdated" />
+            <PublicationList v-if="s.id === 'publications'" :key="person.slug" :html="s.html" />
+            <MarkdownContent v-else :html="s.html" />
           </section>
         </article>
 
@@ -85,13 +82,11 @@ import PhaseTag from '@/components/PhaseTag.vue'
 import Icon from '@/components/Icon.vue'
 import PublicationList from '@/components/PublicationList.vue'
 import NotFound from './NotFound.vue'
-import publications, { updated as pubsUpdated } from 'virtual:publications'
 
 const route = useRoute()
 const person = computed(() => getPerson(route.params.slug))
 const partner = computed(() => person.value && getPartner(person.value.partner))
 const orcid = computed(() => String(person.value?.orcid || '').match(/\d{4}-\d{4}-\d{4}-\d{3}[\dX]/i)?.[0].toUpperCase() || '')
-const pubs = computed(() => publications[orcid.value] || [])
 const wps = computed(() => (person.value?.work_packages || []).map(getWorkPackageByCode).filter(Boolean))
 
 const links = computed(() => {

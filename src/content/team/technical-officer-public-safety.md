@@ -24,3 +24,9 @@ Based at PXL. Supports the operational decision-making and crisis governance wor
 ## Research interests
 
 <!-- To be supplied -->
+
+## Publications
+
+<!-- One publication per line, newest first. Example:
+- Lastname, F. (2026). Title. *Journal*. [Read the paper](https://doi.org/...)
+-->

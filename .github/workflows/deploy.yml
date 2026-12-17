@@ -1,5 +1,4 @@
-# Builds the site and publishes it to GitHub Pages on every push to main,
-# and every Monday morning so publication lists from ORCID stay up to date.
+# Builds the site and publishes it to GitHub Pages on every push to main.
 # One-time setup: repository Settings → Pages → Source: "GitHub Actions".
 name: Deploy to GitHub Pages
 
@@ -7,8 +6,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '0 5 * * 1'
 
 permissions:
   contents: read

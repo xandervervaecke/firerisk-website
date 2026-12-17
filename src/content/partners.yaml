@@ -5,22 +5,6 @@
 # Expertise lines are taken from the consortium table (section 3.4) of the
 # FireRisk scientific project description.
 # ---------------------------------------------------------------------------
-- id: PXL
-  short: PXL
-  name: PXL University of Applied Sciences and Arts
-  institution: PXL University of Applied Sciences and Arts
-  institution_short: PXL
-  website: https://www.pxl.be
-  logo: /images/logos/pxl.png
-  role: Project coordinator
-  expertise:
-    - Technical WUI definition and geospatial analysis
-    - Fuel characteristics and UAV-LiDAR
-    - Geospatial modelling, including cellular automata
-    - Operational decision-making, command post (CP-Ops) and post-incident briefings
-    - Training programmes for firefighters
-    - "Collaboration with end users: firefighters"
-
 - id: UH-CMK
   short: UHasselt · CMK
   name: Hasselt University, Centre for Environmental Sciences (CMK)
@@ -28,6 +12,7 @@
   institution_short: UHasselt
   website: https://www.uhasselt.be
   logo: /images/logos/uhasselt.svg
+  role: Project coordinator
   expertise:
     - Fire propagation and management scenario modelling
     - Citizen awareness
@@ -44,6 +29,21 @@
   expertise:
     - VR visualisation
     - User experience tracking
+
+- id: PXL
+  short: PXL
+  name: PXL University of Applied Sciences and Arts
+  institution: PXL University of Applied Sciences and Arts
+  institution_short: PXL
+  website: https://www.pxl.be
+  logo: /images/logos/pxl.png
+  expertise:
+    - Technical WUI definition and geospatial analysis
+    - Fuel characteristics and UAV-LiDAR
+    - Geospatial modelling, including cellular automata
+    - Operational decision-making, command post (CP-Ops) and post-incident briefings
+    - Training programmes for firefighters
+    - "Collaboration with end users: firefighters"
 
 - id: KU Leuven
   short: KU Leuven

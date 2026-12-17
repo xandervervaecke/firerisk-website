@@ -13,11 +13,11 @@ description: >-
 # Used for the sitemap and social sharing cards. TO CONFIRM
 url: ""
 
-# General project e-mail address. TO CONFIRM
+# General project e-mail address.
 # The contact form sends its messages to this address (via formsubmit.co).
 # The first message sent through the form triggers a one-time activation
 # e-mail to this address: click the link in it, then the form works.
-email: ""
+email: "info@firerisk.be"
 
 # Optional: a different endpoint for the contact form, e.g. the random
 # formsubmit.co alias you get after activation (hides the e-mail address
@@ -25,7 +25,7 @@ email: ""
 contact_form: ""
 
 # Partner id (see partners.yaml) of the coordinating institution.
-coordinator: PXL
+coordinator: UH-CMK
 
 # Funding acknowledgement shown in the footer.
 funding: "FireRisk is funded by the Research Foundation Flanders (FWO)."

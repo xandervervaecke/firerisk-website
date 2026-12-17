@@ -32,3 +32,9 @@ Alongside his studies, Xander gained hands-on industry experience through softwa
 - Immersive environments: VR, CAVE systems, and eye tracking
 - Applied AI systems and LLM-based multi-agent pipelines
 - Interactive data visualisation and human-centred evaluation
+
+## Publications
+
+<!-- One publication per line, newest first. Example:
+- Lastname, F. (2026). Title. *Journal*. [Read the paper](https://doi.org/...)
+-->

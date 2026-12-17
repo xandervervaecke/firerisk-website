@@ -32,3 +32,9 @@ Jarne holds an MSc in Bioscience Engineering (Land, Water, and Climate) from Ghe
 - Geospatial engineering, remote sensing, and spatial data pipelines
 
 - Applied machine learning and AI for environmental and climate modeling
+
+## Publications
+
+<!-- One publication per line, newest first. Example:
+- Lastname, F. (2026). Title. *Journal*. [Read the paper](https://doi.org/...)
+-->

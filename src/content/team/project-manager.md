@@ -15,7 +15,7 @@ placeholder: true
 
 ## Role in FireRisk
 
-Based at PXL. Coordinates the project ([WP10](/research/wp10-project-management)), contributes to the integrated scientific coordination of WP1–8 and supports valorisation in WP9.
+Based at PXL. Manages the project ([WP10](/research/wp10-project-management)), contributes to the integrated scientific coordination of WP1–8 and supports valorisation in WP9.
 
 ## Biography
 
@@ -24,3 +24,9 @@ Based at PXL. Coordinates the project ([WP10](/research/wp10-project-management)
 ## Research interests
 
 <!-- To be supplied -->
+
+## Publications
+
+<!-- One publication per line, newest first. Example:
+- Lastname, F. (2026). Title. *Journal*. [Read the paper](https://doi.org/...)
+-->

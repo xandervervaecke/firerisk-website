@@ -22,7 +22,7 @@
 
           <h2 class="label">Project coordination</h2>
           <p class="coord">
-            {{ coordinator?.name }}
+            {{ coordinator?.institution }}
             <a v-if="coordinator?.website" :href="coordinator.website" target="_blank" rel="noopener noreferrer" class="text-link">
               {{ host(coordinator.website) }} <Icon name="external" :size="14" />
             </a>
@@ -131,7 +131,7 @@ import PartnerLogo from '@/components/PartnerLogo.vue'
 
 usePageMeta({
   title: 'Contact',
-  description: 'Contact the FireRisk consortium and learn about the partner institutions: PXL, Hasselt University, KU Leuven, INBO and the University of Antwerp.',
+  description: 'Contact the FireRisk consortium and learn about the partner institutions: Hasselt University (coordinator), PXL, KU Leuven, INBO and the University of Antwerp.',
 })
 
 const coordinator = getPartner(site.coordinator)

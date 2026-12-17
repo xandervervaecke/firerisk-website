@@ -63,47 +63,6 @@
         </TransitionGroup>
       </div>
     </section>
-
-    <!-- Shared foundations -->
-    <section class="section foundations on-dark" aria-labelledby="foundations-title">
-      <div class="container">
-        <SectionHeader label="Shared foundations" lead="Common study areas, data and open science practices tie the work packages together.">
-          <template #title><span id="foundations-title">Built on shared ground.</span></template>
-        </SectionHeader>
-        <div class="found-grid">
-          <article class="found" v-reveal>
-            <Icon name="map" :size="28" />
-            <h3>Ten case study areas</h3>
-            <p>
-              Selected at the start of the project for the work in WP1–4 and WP7, based on:
-            </p>
-            <ul>
-              <li>fuel type composition</li>
-              <li>abiotic site conditions</li>
-              <li>management regime</li>
-              <li>fire history</li>
-              <li>data collection constraints, including airspace restrictions for UAV flights</li>
-            </ul>
-          </article>
-          <article class="found" v-reveal="80">
-            <Icon name="database" :size="28" />
-            <h3>A central geospatial repository</h3>
-            <p>
-              Pre-processed and continuously updated geospatial datasets, together with the scripts generated in WP1–4,
-              are shared across all project researchers to support collaboration and data exchange.
-            </p>
-          </article>
-          <article class="found" v-reveal="160">
-            <Icon name="open" :size="28" />
-            <h3>Open science</h3>
-            <p>
-              Datasets will be published in public repositories such as UHasselt Research Storage and KU Leuven RDR, and
-              software scripts will be shared through publications and/or GitHub.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
   </div>
 </template>
 
@@ -113,9 +72,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { workPackages, phases, getWorkPackageByCode } from '@/content'
 import { usePageMeta } from '@/composables/usePageMeta'
 import PageHero from '@/components/PageHero.vue'
-import SectionHeader from '@/components/SectionHeader.vue'
 import WorkPackageCard from '@/components/WorkPackageCard.vue'
-import Icon from '@/components/Icon.vue'
 
 usePageMeta({
   title: 'Research',
@@ -181,44 +138,6 @@ const wpTo = (code) => `/research/${getWorkPackageByCode(code)?.slug || ''}`
 .list-leave-active {
   position: absolute;
   visibility: hidden;
-}
-.foundations {
-  background: var(--forest-deep);
-}
-.found-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 1.5rem;
-}
-.found {
-  padding: 2rem;
-  border: 1px solid var(--line-dark);
-  border-radius: var(--radius-lg);
-  background: rgba(23, 27, 25, 0.25);
-}
-.found .icon {
-  color: var(--gold);
-  margin-bottom: 2rem;
-}
-.found h3 {
-  font-size: 1.3rem;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.75rem;
-}
-.found p,
-.found li {
-  color: var(--on-dark-muted);
-  font-size: 0.97rem;
-}
-.found ul {
-  margin: 0;
-  padding-left: 1.1rem;
-}
-.found li + li {
-  margin-top: 0.3rem;
-}
-.found li::marker {
-  color: var(--gold);
 }
 @media (min-width: 900px) {
   .flow-grid {

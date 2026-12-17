@@ -14,21 +14,6 @@
         </div>
 
         <div class="toolbar">
-          <div class="filters" role="group" aria-label="Filter by category">
-            <button type="button" class="filter-btn" :aria-pressed="!category" @click="category = null">
-              All <span class="count">{{ news.length }}</span>
-            </button>
-            <button
-              v-for="c in newsCategories"
-              :key="c"
-              type="button"
-              class="filter-btn"
-              :aria-pressed="category === c"
-              @click="category = c"
-            >
-              {{ c }}
-            </button>
-          </div>
           <label class="search">
             <Icon name="search" :size="18" />
             <span class="visually-hidden">Search news</span>
@@ -44,7 +29,7 @@
         <div v-else class="empty">
           <p v-if="news.length">No articles match your search.</p>
           <p v-else>No news yet. Check back soon.</p>
-          <button v-if="filtering" type="button" class="btn btn-outline btn-small" @click="reset">Clear filters</button>
+          <button v-if="filtering" type="button" class="btn btn-outline btn-small" @click="reset">Clear search</button>
         </div>
       </div>
     </section>
@@ -53,7 +38,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { news, newsCategories } from '@/content'
+import { news } from '@/content'
 import { usePageMeta } from '@/composables/usePageMeta'
 import PageHero from '@/components/PageHero.vue'
 import NewsCard from '@/components/NewsCard.vue'
@@ -61,24 +46,18 @@ import Icon from '@/components/Icon.vue'
 
 usePageMeta({ title: 'News', description: 'News and updates from the FireRisk research project.' })
 
-const category = ref(null)
 const query = ref('')
-const filtering = computed(() => !!category.value || !!query.value.trim())
+const filtering = computed(() => !!query.value.trim())
 const featured = news[0]
 
 const results = computed(() => {
   const q = query.value.trim().toLowerCase()
-  const list = news.filter(
-    (a) =>
-      (!category.value || a.category === category.value) &&
-      (!q || [a.title, a.excerpt, a.category, a.author].join(' ').toLowerCase().includes(q)),
-  )
+  const list = news.filter((a) => !q || [a.title, a.excerpt, a.category, a.author].join(' ').toLowerCase().includes(q))
   // The featured article is shown above the grid when not filtering.
   return filtering.value ? list : list.filter((a) => a !== featured)
 })
 
 function reset() {
-  category.value = null
   query.value = ''
 }
 </script>

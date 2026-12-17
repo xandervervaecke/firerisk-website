@@ -24,3 +24,9 @@ Doctoral position at KU Leuven. Develops high-resolution, near-real-time informa
 ## Research interests
 
 <!-- To be supplied -->
+
+## Publications
+
+<!-- One publication per line, newest first. Example:
+- Lastname, F. (2026). Title. *Journal*. [Read the paper](https://doi.org/...)
+-->

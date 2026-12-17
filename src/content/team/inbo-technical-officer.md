@@ -24,3 +24,9 @@ Based at INBO. Supports field work for post-fire resilience monitoring ([WP7](/r
 ## Research interests
 
 <!-- To be supplied -->
+
+## Publications
+
+<!-- One publication per line, newest first. Example:
+- Lastname, F. (2026). Title. *Journal*. [Read the paper](https://doi.org/...)
+-->
