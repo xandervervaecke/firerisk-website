@@ -2,7 +2,7 @@
 name: "Jarne Lecoutre"
 position: "Doctoral researcher, WUI mapping & fire spread modelling"
 partner: Hasselt University, Centre for Environmental Sciences (CMK)
-photo: "/public/images/team/jarne-lecoutre.jpg"
+photo: "/images/team/jarne-lecoutre.jpg"
 email: ""
 website: ""
 linkedin: ""
