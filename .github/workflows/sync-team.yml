@@ -20,14 +20,14 @@ jobs:
           SLUG: ${{ github.event.client_payload.slug }}
           MARKDOWN: ${{ github.event.client_payload.markdown }}
           PHOTO_EXT: ${{ github.event.client_payload.photo_ext }}
-          PHOTO_B64: ${{ github.event.client_payload.photo_base64 }}
+          PHOTO_URL: ${{ github.event.client_payload.photo_url }}
         run: |
           mkdir -p src/content/team
           printf '%s\n' "$MARKDOWN" > "src/content/team/${SLUG}.md"
 
-          if [ -n "$PHOTO_B64" ] && [ -n "$PHOTO_EXT" ]; then
+          if [ -n "$PHOTO_URL" ] && [ -n "$PHOTO_EXT" ]; then
             mkdir -p public/images/team
-            printf '%s' "$PHOTO_B64" | base64 -d > "public/images/team/${SLUG}.${PHOTO_EXT}"
+            curl -L -f "$PHOTO_URL" -o "public/images/team/${SLUG}.${PHOTO_EXT}"
           fi
 
       - name: Create Pull Request for Approval
